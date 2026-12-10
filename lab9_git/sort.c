@@ -9,3 +9,8 @@ void bubble_sort(int a[], int n) {
 }
 //комментарий
 //ещё комментарий
+
+int main(){
+    int a[] = {4, 2, 0};
+    bubble_sort(a, 3);
+}
