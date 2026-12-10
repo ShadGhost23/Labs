@@ -11,6 +11,6 @@ void bubble_sort(int a[], int n) {
 //ещё комментарий
 
 int main(){
-    int a[] = {4, 2, 0};
+    int a[] = {4, 2};
     bubble_sort(a, 3);
 }
