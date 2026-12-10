@@ -9,13 +9,13 @@ OBJS    = main.o storage.o stats.o limits.o ui.o
 all: $(TARGET)
 
 $(TARGET): $(OBJS)
- $(CC) $(CFLAGS) -o $@ $^
+	$(CC) $(CFLAGS) -o $@ $^
 
 %.o: %.c common.c
- $(CC) $(CFLAGS) -c $< -o $@
+	$(CC) $(CFLAGS) -c $< -o $@
 
 run: $(TARGET)
- ./$(TARGET)
+	./$(TARGET)
 
 clean:
- rm -f $(OBJS) $(TARGET)
+	rm -f $(OBJS) $(TARGET)
