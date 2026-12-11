@@ -1,52 +1,52 @@
-Личные финансы
-
-Консольная программа для учёта личных трат. Читает и сохраняет данные в
-`budget.txt`, считает баланс и суммы по категориям, находит самую крупную
-трату, следит за лимитами по категориям и рисует столбики расходов.
-
-Проект **многофайловый**, но **без заголовочных файлов `.h`** — все общие
-структуры и прототипы вынесены в `common.c`, который подключается через
-`#include "common.c"` и **не компилируется отдельно**
-
-Сборка и запуск
-
-Требуется `gcc` и `make` (Linux/macOS; на Windows — WSL или MinGW).
-
-Пример работы
-
-### Главное меню
-
-```
-╔══════════════════════ ЛИЧНЫЕ ФИНАНСЫ ══════════════════════╗
-║  1.  Добавить трату                                         ║
-║  2.  Показать сводку                                        ║
-║  3.  Задать лимит на категорию                              ║
-║  4.  Проверить лимиты                                       ║
-║  0.  Выход (с сохранением в budget.txt)                     ║
-╚═════════════════════════════════════════════════════════════╝
-  Ваш выбор:
-```
-
-### Сводка
-
-```
-╔══════════════════════════ СВОДКА ══════════════════════════╗
-  Всего записей: 5
-  Баланс (сумма трат): 2030.50
-
-  По категориям:
-    food               770.50
-    transport           60.00
-    entertainment     1200.00
-
-  Крупнейшая трата: 2024-05-03 | entertainment | 1200.00
-
-  Расходы по категориям (столбики):
-  food         | ###################     770.50
-  transport    | #                        60.00
-  entertainment| ############################## 1200.00
-
-  Лимиты:
-  ✔  food         потрачено   770.50 /  1000.00  (остаток 229.50)
-  ⚠  entertainment потрачено 1200.00 /  1000.00  (перерасход 200.00)
-  !!! Есть превышения лимитов !!!
+# Labs
+![alt text](screen0.png)
+![alt text](screen1.png)
+![alt text](screen2.png)
+![alt text](screen3.png)
+![alt text](screen4.png)
+![alt text](screen5.png)
+![alt text](screen6.png)
+![alt text](screen7.png)
+![alt text](screen8.png)
+![alt text](screen9.png)
+![alt text](screen10.png)
+![alt text](screen11.png)
+![alt text](screen12.png)
+![alt text](screen13.png)
+![alt text](screen14.png)
+![alt text](screen15.png)
+![alt text](screen16.png)
+![alt text](screen17.png)
+![alt text](screen18.png)
+![alt text](screen20.png)
+![alt text](screen21.png)
+![alt text](screen23.png)
+![alt text](screen24.png)
+![alt text](screen26.png)
+![alt text](screen27.png)
+![alt text](screen29.png)
+![alt text](screen30.png)
+![alt text](screen31.png)
+![alt text](screen32.png)
+![alt text](screen33.png)
+![alt text](screen34.png)
+![alt text](screen35.png)
+![alt text](screen36.png)
+![alt text](screen37.png)
+![alt text](screen38.png)
+![alt text](screen39.png)
+![alt text](screen40.png)
+![alt text](screen41.png)
+![alt text](screen42.png)
+![alt text](screen43.png)
+![alt text](screen44.png)
+![alt text](screen45.png)
+![alt text](screen46.png)
+![alt text](screen47.png)
+![alt text](screen49.png)
+![alt text](screen50.png)
+![alt text](screen51.png)
+![alt text](screen52.png)
+![alt text](screen54.png)
+![alt text](screen55.png)
+![alt text](screen56.png)
